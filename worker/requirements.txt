@@ -1,0 +1,10 @@
+# 蜂群算力 Worker 依赖
+
+# 核心
+torch>=2.0.0
+transformers>=4.40.0
+accelerate>=0.30.0
+
+# 工具
+httpx>=0.24.0
+huggingface-hub>=0.22.0

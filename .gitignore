@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+*.zip
+*.log
+.env
+# 忽略编译产物
+*.so
+dist/
+build/
+*.egg-info/
+miner/dist/
+miner/build/
